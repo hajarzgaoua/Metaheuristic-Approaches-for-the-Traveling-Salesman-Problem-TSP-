@@ -89,8 +89,3 @@ Gain(%) = 100 × (C_greedy − C_meta) / C_greedy
 * Pandas
 * Matplotlib
 
-## Author
-
-Hajar ZGAOUA
-Master – Artificial Intelligence & Operations Research
-Faculty of Sciences – Moulay Ismail University
